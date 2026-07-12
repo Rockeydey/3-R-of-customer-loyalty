@@ -1,1 +1,5 @@
-pandas
+# Updated : 2026-07-12
+# Python version : 3.12.0
+
+numpy==2.5.1
+pandas==3.0.3

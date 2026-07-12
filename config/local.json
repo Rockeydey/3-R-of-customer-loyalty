@@ -1,0 +1,12 @@
+{
+  "local_version": "0.0.1",
+  "updated_on": "2026-07-12",
+  "parameters": {
+    "html_output_path": {
+      "type": "string",
+      "required": true,
+      "default": "outputs",
+      "description": "Path to save the generated HTML dashboard"
+    }
+  }
+}
